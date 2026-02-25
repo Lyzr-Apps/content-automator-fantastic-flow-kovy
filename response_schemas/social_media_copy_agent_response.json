@@ -1,0 +1,34 @@
+{
+  "agent_name": "Social Media Copy Agent",
+  "agent_id": "699e743a7a461c5875f336ef",
+  "description": "Creates platform-specific social media posts for Twitter, Instagram, and LinkedIn from the brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "twitter": {
+      "post": "string",
+      "character_count": "number"
+    },
+    "instagram": {
+      "caption": "string",
+      "hashtags": "string"
+    },
+    "linkedin": {
+      "post": "string"
+    }
+  },
+  "example_response": {
+    "twitter": {
+      "post": "sample string",
+      "character_count": 0
+    },
+    "instagram": {
+      "caption": "sample string",
+      "hashtags": "sample string"
+    },
+    "linkedin": {
+      "post": "sample string"
+    }
+  }
+}

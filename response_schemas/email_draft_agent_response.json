@@ -1,0 +1,26 @@
+{
+  "agent_name": "Email Draft Agent",
+  "agent_id": "699e743ab314849254ccc133",
+  "description": "Drafts promotional or newsletter emails with subject lines, body copy, and CTAs aligned with e-commerce brand voice",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject_lines": ["string"],
+    "preview_text": "string",
+    "greeting": "string",
+    "body": "string",
+    "cta_text": "string",
+    "sign_off": "string",
+    "ps_line": "string"
+  },
+  "example_response": {
+    "subject_lines": ["sample string"],
+    "preview_text": "sample string",
+    "greeting": "sample string",
+    "body": "sample string",
+    "cta_text": "sample string",
+    "sign_off": "sample string",
+    "ps_line": "sample string"
+  }
+}

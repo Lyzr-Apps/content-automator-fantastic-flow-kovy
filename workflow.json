@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Content Brief Input", "nodeCategory": "input"},
+    {"id": "content_coordinator", "type": "Agent", "label": "Content Coordinator", "nodeCategory": "agent"},
+    {"id": "blog_writer", "type": "Agent", "label": "Blog Writer Agent", "nodeCategory": "agent"},
+    {"id": "social_media_copy", "type": "Agent", "label": "Social Media Copy Agent", "nodeCategory": "agent"},
+    {"id": "email_draft", "type": "Agent", "label": "Email Draft Agent", "nodeCategory": "agent"},
+    {"id": "content_summarizer", "type": "Agent", "label": "Content Summarizer Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Generated Content Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "content_coordinator"},
+    {"source": "content_coordinator", "target": "blog_writer"},
+    {"source": "content_coordinator", "target": "social_media_copy"},
+    {"source": "content_coordinator", "target": "email_draft"},
+    {"source": "content_coordinator", "target": "content_summarizer"},
+    {"source": "blog_writer", "target": "output_node"},
+    {"source": "social_media_copy", "target": "output_node"},
+    {"source": "email_draft", "target": "output_node"},
+    {"source": "content_summarizer", "target": "output_node"}
+  ]
+}

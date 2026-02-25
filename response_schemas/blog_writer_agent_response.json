@@ -1,0 +1,38 @@
+{
+  "agent_name": "Blog Writer Agent",
+  "agent_id": "699e743a0989c1261e093434",
+  "description": "Generates long-form blog post drafts with SEO-friendly structure, headings, and brand-aligned tone from the provided topic/brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "introduction": "string",
+    "sections": [
+      {
+        "heading": "string",
+        "content": "string"
+      }
+    ],
+    "conclusion": "string",
+    "seo_notes": {
+      "meta_description": "string",
+      "keywords": "string"
+    }
+  },
+  "example_response": {
+    "title": "sample string",
+    "introduction": "sample string",
+    "sections": [
+      {
+        "heading": "sample string",
+        "content": "sample string"
+      }
+    ],
+    "conclusion": "sample string",
+    "seo_notes": {
+      "meta_description": "sample string",
+      "keywords": "sample string"
+    }
+  }
+}

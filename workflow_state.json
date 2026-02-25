@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "content_coordinator": {
+      "agent_id": "699e745a9ff614f6db89641b",
+      "type": "manager"
+    },
+    "blog_writer": {
+      "agent_id": "699e743a0989c1261e093434",
+      "type": "sub-agent"
+    },
+    "social_media_copy": {
+      "agent_id": "699e743a7a461c5875f336ef",
+      "type": "sub-agent"
+    },
+    "email_draft": {
+      "agent_id": "699e743ab314849254ccc133",
+      "type": "sub-agent"
+    },
+    "content_summarizer": {
+      "agent_id": "699e743b4bce51db91bc53d2",
+      "type": "sub-agent"
+    }
+  }
+}

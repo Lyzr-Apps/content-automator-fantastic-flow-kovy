@@ -1,0 +1,20 @@
+{
+  "agent_name": "Content Summarizer Agent",
+  "agent_id": "699e743b4bce51db91bc53d2",
+  "description": "Condenses the topic brief or generated long-form content into concise summaries suitable for quick sharing or repurposing",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "key_points": ["string"],
+    "one_liner_takeaway": "string",
+    "repurposing_ideas": ["string"]
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "key_points": ["sample string"],
+    "one_liner_takeaway": "sample string",
+    "repurposing_ideas": ["sample string"]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "699e745a9ff614f6db89641b",
+  "description": "Receives the content brief and selected output types, routes to appropriate sub-agents, aggregates all generated content into a unified response for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "blog": {
+      "title": "string",
+      "introduction": "string",
+      "sections": [
+        {
+          "heading": "string",
+          "content": "string"
+        }
+      ],
+      "conclusion": "string",
+      "seo_notes": {
+        "meta_description": "string",
+        "keywords": "string"
+      }
+    },
+    "social_media": {
+      "twitter": {
+        "post": "string",
+        "character_count": "number"
+      },
+      "instagram": {
+        "caption": "string",
+        "hashtags": "string"
+      },
+      "linkedin": {
+        "post": "string"
+      }
+    },
+    "email": {
+      "subject_lines": [
+        "string"
+      ],
+      "preview_text": "string",
+      "greeting": "string",
+      "body": "string",
+      "cta_text": "string",
+      "sign_off": "string",
+      "ps_line": "string"
+    },
+    "summary": {
+      "executive_summary": "string",
+      "key_points": [
+        "string"
+      ],
+      "one_liner_takeaway": "string",
+      "repurposing_ideas": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "blog": {
+      "title": "sample string",
+      "introduction": "sample string",
+      "sections": [
+        {
+          "heading": "sample string",
+          "content": "sample string"
+        }
+      ],
+      "conclusion": "sample string",
+      "seo_notes": {
+        "meta_description": "sample string",
+        "keywords": "sample string"
+      }
+    },
+    "social_media": {
+      "twitter": {
+        "post": "sample string",
+        "character_count": 0
+      },
+      "instagram": {
+        "caption": "sample string",
+        "hashtags": "sample string"
+      },
+      "linkedin": {
+        "post": "sample string"
+      }
+    },
+    "email": {
+      "subject_lines": [
+        "sample string"
+      ],
+      "preview_text": "sample string",
+      "greeting": "sample string",
+      "body": "sample string",
+      "cta_text": "sample string",
+      "sign_off": "sample string",
+      "ps_line": "sample string"
+    },
+    "summary": {
+      "executive_summary": "sample string",
+      "key_points": [
+        "sample string"
+      ],
+      "one_liner_takeaway": "sample string",
+      "repurposing_ideas": [
+        "sample string"
+      ]
+    }
+  }
+}
